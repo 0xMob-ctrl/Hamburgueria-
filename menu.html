@@ -1,14 +1,127 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Menu</title>
+  <title>Menu — Hamburgueria | Matola</title>
+  <meta name="description" content="Menu da Hamburgueria: hambúrgueres, combos, acompanhamentos e bebidas com preços. Peça pelo WhatsApp.">
+  <link rel="canonical" href="https://0xmob-ctrl.github.io/Hamburgueria-/menu.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hamburgueria">
+  <meta property="og:title" content="Menu — Hamburgueria">
+  <meta property="og:description" content="Veja os preços e faça o seu pedido pelo WhatsApp.">
+  <meta property="og:image" content="https://0xmob-ctrl.github.io/Hamburgueria-/img/hamb%C3%BArguer.png">
+  <link rel="icon" type="image/png" href="img/hambúrguer.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="back-link" href="index.html">← Voltar ao início</a>
+
   <header>
-    <h1>Hello world!</h1>
+    <div class="logo">Hamburgueria</div>
+    <input type="checkbox" id="menu-button" aria-label="Abrir menu">
+    <label for="menu-button" class="menu-btn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    <nav>
+      <a href="index.html#início">Início</a>
+      <a href="#hamburgueres">Hambúrgueres</a>
+      <a href="#combos">Combos</a>
+      <a href="#acompanhamentos">Acompanhamentos</a>
+      <a href="#bebidas">Bebidas</a>
+    </nav>
   </header>
+
+  <main class="menu-page">
+    <section id="hamburgueres">
+      <h2>Hambúrgueres</h2>
+      <hr>
+      <div class="menu-item">
+        <div><strong>Hambúrguer Simples</strong><span class="desc">Carne grelhada, queijo, alface, tomate e molho da casa.</span></div>
+        <span class="price">250 MT</span>
+      </div>
+      <div class="menu-item">
+        <div><strong>Hambúrguer Duplo</strong><span class="desc">Duas carnes, duplo queijo e bacon.</span></div>
+        <span class="price">380 MT</span>
+      </div>
+      <div class="menu-item">
+        <div><strong>Hambúrguer Frango Crocante</strong><span class="desc">Peito de frango panado, alface e maionese.</span></div>
+        <span class="price">300 MT</span>
+      </div>
+      <div class="menu-item">
+        <div><strong>Hambúrguer Vegetariano</strong><span class="desc">Hambúrguer de legumes grelhado com salada.</span></div>
+        <span class="price">280 MT</span>
+      </div>
+    </section>
+
+    <section id="combos">
+      <h2>Combos</h2>
+      <hr>
+      <div class="menu-item">
+        <div><strong>Combo Simples</strong><span class="desc">Hambúrguer simples + batata frita + refrigerante.</span></div>
+        <span class="price">400 MT</span>
+      </div>
+      <div class="menu-item">
+        <div><strong>Combo Duplo</strong><span class="desc">Hambúrguer duplo + batata frita grande + refrigerante.</span></div>
+        <span class="price">550 MT</span>
+      </div>
+      <div class="menu-item">
+        <div><strong>Combo Família</strong><span class="desc">4 hambúrgueres + 2 batatas grandes + 4 bebidas.</span></div>
+        <span class="price">1 200 MT</span>
+      </div>
+    </section>
+
+    <section id="acompanhamentos">
+      <h2>Acompanhamentos</h2>
+      <hr>
+      <div class="menu-item">
+        <div><strong>Batata Frita</strong><span class="desc">Porção individual, crocante.</span></div>
+        <span class="price">120 MT</span>
+      </div>
+      <div class="menu-item">
+        <div><strong>Batata Frita Grande</strong><span class="desc">Para partilhar.</span></div>
+        <span class="price">200 MT</span>
+      </div>
+      <div class="menu-item">
+        <div><strong>Onion Rings</strong><span class="desc">Anéis de cebola empanados (6 un.).</span></div>
+        <span class="price">150 MT</span>
+      </div>
+    </section>
+
+    <section id="bebidas">
+      <h2>Bebidas</h2>
+      <hr>
+      <div class="menu-item">
+        <div><strong>Refrigerante</strong><span class="desc">Lata 330 ml.</span></div>
+        <span class="price">70 MT</span>
+      </div>
+      <div class="menu-item">
+        <div><strong>Água</strong><span class="desc">Garrafa 500 ml.</span></div>
+        <span class="price">40 MT</span>
+      </div>
+      <div class="menu-item">
+        <div><strong>Sumo Natural</strong><span class="desc">Laranja ou manga, feito na hora.</span></div>
+        <span class="price">120 MT</span>
+      </div>
+    </section>
+
+    <p class="menu-cta">
+      <a class="primary-inline"
+         href="https://wa.me/258861632777?text=Ol%C3%A1!%20Vi%20o%20menu%20no%20site%20e%20quero%20fazer%20um%20pedido."
+         target="_blank" rel="noopener">Fazer pedido pelo WhatsApp →</a>
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Hamburgueria. Todos os direitos reservados.</p>
+  </footer>
+
+  <a class="whatsapp-float"
+     href="https://wa.me/258861632777?text=Ol%C3%A1!%20Vi%20o%20menu%20no%20site%20e%20quero%20fazer%20um%20pedido."
+     target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <img src="img/sapp.svg" alt="">
+  </a>
 </body>
 </html>

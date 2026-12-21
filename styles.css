@@ -12,6 +12,7 @@
 }
 html{
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 body {
   width: 100%;
@@ -35,7 +36,7 @@ header {
 }
 nav{
   gap: 30px;
-  align-items: center; 
+  align-items: center;
   display: flex;
   max-width: 1200px;
   padding: 8px;
@@ -51,15 +52,15 @@ nav a:hover{
 }
 
 .menu-btn {
-    display: none; 
+    display: none;
     flex-direction: column;
-    gap: 6px; 
+    gap: 6px;
     cursor: pointer;
     padding: 8px;
 }
 .menu-btn span {
     background: var(--Laranja);
-    width: 27px; 
+    width: 27px;
     height: 3px;
     border-radius: 5px;
 }
@@ -70,7 +71,7 @@ nav a:hover{
   width: 100%;
   height: 100vh;
   gap: 10px;
-  
+
 }
 .hero {
   padding-inline: 20px;
@@ -132,7 +133,8 @@ hr {
   align-items: center;
 }
 #menu {
-  height: 50vh;
+  min-height: 50vh;
+  padding-bottom: 40px;
 }
 #menu p{
   text-align: center;
@@ -159,6 +161,9 @@ hr {
   height: 150px;
   border-radius: 13px;
 }
+.card h3{
+  padding: 8px 4px 12px;
+}
 #sobre {
   width: 100%;
   min-height: 50vh;
@@ -177,6 +182,7 @@ hr {
   height: 350px;
   width: 100%;
   border-radius: 15px;
+  object-fit: cover;
 }
 .sobre a{
   display: flex;
@@ -195,18 +201,24 @@ hr {
 
 #serviço{
   padding-left: 20px;
-  height: 50vh;
-  width: 100%; 
+  min-height: 50vh;
+  width: 100%;
+  padding-bottom: 40px;
 }
 .serviço {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   color: var(--branco);
 }
+.serviço ul{
+  padding-left: 20px;
+  line-height: 2;
+}
 .serviço img{
   width: 100%;
   height: 250px;
   border-radius: 50px;
+  object-fit: cover;
 }
 
 
@@ -217,6 +229,7 @@ hr {
   grid-template-columns: repeat(2, 1fr);
   gap: 18px;
   margin: auto;
+  padding: 20px 0 40px;
 }
 
 #contacto h3, #contacto p{
@@ -244,11 +257,127 @@ hr {
   color: var(--branco);
 }
 
+/* --- Novos: mapa, botão "como chegar" --- */
+#contacto a.map-btn{
+  display: inline-block;
+  border: 1px solid var(--Laranja);
+  border-radius: 12px;
+  padding: 8px 14px;
+  color: var(--Laranja);
+  width: fit-content;
+  margin-top: 6px;
+  font-size: 15px;
+}
+#contacto a.map-btn:hover{
+  background: var(--Laranja);
+  color: var(--preto);
+}
+.mapa{
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 10px auto 0;
+  padding-inline: 20px;
+}
+.mapa iframe{
+  display: block;
+  border-radius: 15px;
+  filter: grayscale(0.2) contrast(1.05);
+}
+
+/* --- Novos: botão flutuante do WhatsApp --- */
+.whatsapp-float{
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--Laranja);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,.5);
+  z-index: 50;
+}
+.whatsapp-float img{
+  width: 32px;
+  height: 32px;
+}
+.whatsapp-float:hover{
+  transform: scale(1.06);
+}
+
+/* --- Novos: página de menu --- */
+.back-link{
+  display: inline-block;
+  color: var(--Laranja);
+  text-decoration: none;
+  padding: 12px 20px;
+  font-size: 15px;
+}
+.back-link:hover{ text-decoration: underline; }
+.menu-page{
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 10px 20px 60px;
+}
+.menu-page section{
+  margin-top: 40px;
+  scroll-margin-top: 90px;
+}
+.menu-page section h2{
+  font-size: 26px;
+}
+.menu-item{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  border-bottom: 1px solid #2a2520;
+  padding: 14px 4px;
+  color: var(--branco);
+}
+.menu-item strong{
+  display: block;
+  color: var(--branco);
+  font-size: 17px;
+}
+.menu-item .desc{
+  display: block;
+  color: #b8b2a6;
+  font-size: 14px;
+  margin-top: 3px;
+}
+.menu-item .price{
+  color: var(--amarelo);
+  font-weight: bold;
+  white-space: nowrap;
+  font-size: 16px;
+}
+.menu-cta{
+  text-align: center;
+  margin-top: 40px;
+}
+.primary-inline{
+  display: inline-block;
+  background: var(--Laranja);
+  color: var(--preto);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 22px;
+  border-radius: 12px;
+}
+.primary-inline:hover{
+  background: var(--amarelo);
+}
+
 footer {
   background-color: black;
   color: #8F9788;
-  font-size: 7px;
+  font-size: 12px;
   text-align: right;
+  padding: 18px 0;
 }
 footer p{
   margin-right: 20px;
@@ -260,7 +389,7 @@ footer p{
     nav{
       display: none;
       flex-direction: column;
-      gap:0; 
+      gap:0;
       align-items: flex-start;
       width: 100%;
       padding-top: 15px;
@@ -282,10 +411,10 @@ footer p{
   }
   hr {
     width: 60%;
-    
+
   }
   #menu {
-    height: 85vh;
+    min-height: 85vh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -294,5 +423,14 @@ footer p{
   #sobre {
     display: flex;
     flex-direction: column;
+  }
+  .hero{
+    width: 100%;
+  }
+  .menu-item{
+    flex-direction: row;
+  }
+  .mapa iframe{
+    height: 260px;
   }
 }
